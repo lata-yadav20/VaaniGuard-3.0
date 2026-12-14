@@ -1,1 +1,41 @@
 @import "tailwindcss";
+
+:root {
+  --vg-bg-main: #050914;
+  --vg-bg-sidebar: #080f1d;
+  --vg-bg-panel: #0b1424;
+  --vg-bg-card: #0d192b;
+  --vg-bg-input: #070f1c;
+  --vg-border: #1c2b40;
+  --vg-border-hover: #293e5c;
+  --vg-accent-cyan: #22d3ee;
+  --vg-accent-blue: #3b82f6;
+  --vg-text-main: #f1f5f9;
+  --vg-text-muted: #94a3b8;
+  --vg-success: #34d399;
+  --vg-warning: #fbbf24;
+  --vg-critical: #f43f5e;
+  color-scheme: dark;
+}
+
+@theme {
+  --color-vg-main: var(--vg-bg-main);
+  --color-vg-sidebar: var(--vg-bg-sidebar);
+  --color-vg-panel: var(--vg-bg-panel);
+  --color-vg-card: var(--vg-bg-card);
+  --color-vg-input: var(--vg-bg-input);
+  --color-vg-border: var(--vg-border);
+  --color-vg-border-hover: var(--vg-border-hover);
+  --color-vg-cyan: var(--vg-accent-cyan);
+  --color-vg-blue: var(--vg-accent-blue);
+  --color-vg-text: var(--vg-text-main);
+  --color-vg-muted: var(--vg-text-muted);
+}
+
+html,
+body {
+  background-color: var(--vg-bg-main);
+  color: var(--vg-text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
